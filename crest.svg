@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" fill="none">
+  <defs><clipPath id="ring"><circle cx="30" cy="30" r="26.7"/></clipPath></defs>
+  <g stroke="#fffaf0" stroke-width="1.9">
+    <circle cx="30" cy="30" r="27.4"/>
+    <g clip-path="url(#ring)" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="30" cy="16" r="4.6" fill="#fffaf0" stroke="none"/>
+      <path d="M1 27C12 26 21 34 30 40S49 48 57 49M3 32C13 32 20 39 28 44S41 51 51 53M5 37C14 38 21 46 27 49S34 53 41 57M7 43C14 45 20 53 29 58"/>
+      <path d="M13 28.5C19 28 25 23 30 23S41 28 47 29M20 32C24 31 27 28 30 28S36 31 40 32M25 36L30 33.4 35 36M59 27C49 26 39 34 30 40M57 32Q49 32 35 43M55 37Q49 38 41 46M53 42L47 48"/>
+    </g>
+  </g>
+</svg>

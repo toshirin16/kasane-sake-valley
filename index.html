@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KASANE — Sake Brewery in Niigata</title>
+  <meta name="description" content="From the rice terraces of Niigata to a cup of sake. A bilingual portrait of Kasane, a fictional Japanese brewery.">
+  <meta name="theme-color" content="#151a15">
+  <link rel="icon" href="crest.svg" type="image/svg+xml">
+  <link rel="preload" href="cormorant-garamond.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="valley.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#story" data-ja="本文へ">Skip to content</a>
+  <header id="mast">
+    <a class="brand" href="#home" aria-label="Kasane Sake Brewery">
+      <img src="crest.svg" alt="" width="56" height="56">
+      <span class="wordmark">KASANE<small>SAKE BREWERY</small></span>
+    </a>
+    <nav id="nav" aria-label="Main" data-label-ja="メインナビゲーション">
+      <a href="#story" data-ja="蔵の物語">Our Story</a>
+      <a href="#land" data-ja="風土">Our Land</a>
+      <a href="#craft" data-ja="酒造り">The Craft</a>
+      <a href="#sake" data-ja="酒のご紹介">Our Sake</a>
+      <a href="#visit" data-ja="蔵見学">Visit Us</a>
+      <a href="#pairings" data-ja="日本酒と和菓子">Sake &amp; Wagashi</a>
+    </nav>
+    <div class="tools">
+      <div class="languages" role="group" aria-label="Language / 言語">
+        <button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="ja" lang="ja" aria-label="日本語" aria-pressed="false">JP</button>
+      </div>
+      <button id="menu" type="button" aria-label="Menu" data-label-ja="メニュー" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-label="Scenes of Kasane" data-label-ja="かさねの風景">
+      <div class="scenes" aria-hidden="true">
+        <video class="selected" src="harvest.mp4" poster="valley.webp" width="1902" height="828" muted playsinline loop preload="metadata" disablepictureinpicture></video>
+        <img src="craft.webp" width="1774" height="887" fetchpriority="low" alt="">
+        <img src="pairing.webp" width="1774" height="887" fetchpriority="low" alt="">
+      </div>
+      <div class="caption">
+        <h1><span class="en" lang="en">Our sake<br>begins here.</span><span class="ja" lang="ja">この一杯は、<br>この土地から。</span></h1>
+        <div class="verse">
+          <span class="en" lang="ja">この一杯は、この土地から。</span>
+          <span class="ja" lang="en">Our sake begins here.</span>
+          <span class="seal" lang="ja" aria-hidden="true">重</span>
+        </div>
+      </div>
+      <div class="heroFoot">
+        <a class="scroll" href="#story"><span data-ja="蔵の物語へ">Scroll to explore</span></a>
+        <div class="slider" role="group" aria-label="Brewery scenes" data-label-ja="映像と写真の切り替え">
+          <span class="count" id="current" aria-hidden="true">01</span>
+          <div class="tracks">
+            <button type="button" aria-pressed="true" aria-label="Rice terraces at dawn" data-label-ja="朝の棚田"></button>
+            <button type="button" aria-pressed="false" aria-label="Hands in steamed rice" data-label-ja="蒸米をほぐす手"></button>
+            <button type="button" aria-pressed="false" aria-label="Sake and a spring sweet" data-label-ja="日本酒と春の和菓子"></button>
+          </div>
+          <span class="count" aria-hidden="true">03</span>
+          <button id="play" class="round" type="button" aria-label="Play film" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="start" d="M8 5 19 12 8 19Z"/><path class="stop" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="story paper" id="story">
+      <div class="shell">
+        <p class="label" data-ja="蔵の物語">Our Story</p>
+        <h2 data-ja="四代、同じあぜ道を歩く。">Four generations, one valley.</h2>
+        <p class="bodyText" data-ja="秋、最後の稲を刈り終えると、田を耕したその手で、冬の仕込みの支度を始めます。新潟の山あいで、わたしたちの家族が四代にわたり繰り返してきたことです。">When the last rice is cut in autumn, the hands that worked the fields begin preparing the brewery for winter. For four generations, our family has followed this rhythm in the hills of Niigata.</p>
+        <div class="land" id="land">
+          <img src="hills.svg" alt="" loading="lazy" width="510" height="298">
+          <div>
+            <p class="label" data-ja="風土">Our Land</p>
+            <h3 data-ja="雪どけの水が、田を渡る。">Where the snow goes.</h3>
+            <p class="bodyText" data-ja="山の雪が解ける頃、細い水路を伝って、上の田から下の田へ水が流れます。幾重にも連なる田の景色を、わたしたちは「かさね」という蔵の名に込めました。">In spring, meltwater follows narrow channels from one rice terrace to the next. These fields, layered one above another, gave our brewery its name. In Japanese, <em>kasane</em> evokes layers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo craft" id="craft">
+      <img class="backdrop" src="craft.webp" loading="lazy" alt="A brewer feels the steamed rice in a cedar tray." data-alt-ja="蒸した米を杉の箱の中でほぐす蔵人の手">
+      <div class="shell">
+        <p class="label" data-ja="酒造り">The Craft</p>
+        <h2 data-ja="手のひらで、米を読む。">A brewer’s touch.</h2>
+        <div class="switch" role="group" aria-label="Brewing stages" data-label-ja="酒造りの工程">
+          <button aria-pressed="true" data-ja="蒸し">Steaming</button>
+          <button aria-pressed="false" data-ja="麹造り">Kōji</button>
+          <button aria-pressed="false" data-ja="発酵">Fermentation</button>
+        </div>
+        <div class="steps" aria-live="polite">
+          <p data-ja="蒸し上がった一粒を指先でそっとつぶす。外はしっかり、中はふっくら。確かめたら米を広げ、立ちのぼる湯気とともに熱を逃がします。">A grain pressed between two fingers tells us when the rice is ready. We look for a firm surface and a soft heart. Then we spread the rice out to cool.</p>
+          <p hidden data-ja="蒸米に種麹をふり、温かな麹室で育てます。手でほぐしながら、米が抱く熱と、かすかに甘みを帯びていく香りを確かめます。">In the warm kōji room, we dust steamed rice with spores. As the kōji grows, we turn the grains by hand, feeling for warmth and following the first trace of sweetness.</p>
+          <p hidden data-ja="水、米、麹、酵母がひとつになる仕込みの朝。冬の冷気の中で、泡の輪郭や香りの変化を、日々、仕込み帳に記します。">In the cool of winter, rice, water, kōji and yeast meet in the tank. Each morning we note the scent of the mash and the changing pattern of bubbles on its surface.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection paper" id="sake">
+      <div class="shell split">
+        <img class="plate" src="sake.webp" loading="lazy" width="1254" height="1254" alt="Kasane’s three bottles with green, mist-grey and amber mountain labels." data-alt-ja="緑、霞色、琥珀色の山並みをあしらった、かさね酒造の三本">
+        <div class="notes">
+          <p class="label" data-ja="酒のご紹介">Our Sake</p>
+          <h2 data-ja="山を映す、三つの酒。">Three expressions.</h2>
+          <div class="tastes">
+            <details name="brew" open>
+              <summary><span data-ja="青葉">Aoba</span><small data-ja="純米吟醸">Junmai Ginjō</small></summary>
+              <p data-ja="青りんごのような香りと、すっと切れる後味。緑の山のラベルが目印です。軽く冷やして、山菜の天ぷらと。">Look for the green hills. A hint of green apple gives way to a clean, dry finish. Serve lightly chilled with mountain vegetable tempura.</p>
+            </details>
+            <details name="brew">
+              <summary><span data-ja="霧">Kiri</span><small data-ja="純米大吟醸">Junmai Daiginjō</small></summary>
+              <p data-ja="霧をまとった白い瓶。洋梨の香りと、なめらかな口あたり。少し冷やした一杯に、白あんの練り切りを添えて。">The frosted bottle holds our most delicate sake. Soft pear on the nose, silk on the tongue. Serve cool with a sweet made from white bean paste.</p>
+            </details>
+            <details name="brew">
+              <summary><span data-ja="穂">Minori</span><small data-ja="純米">Junmai</small></summary>
+              <p data-ja="実りの秋を思わせる琥珀色の瓶。炊きたての米を思わせるふくよかな旨みと、長い余韻。ぬる燗で、焼いたきのこと。">In the amber bottle, the rounded taste of freshly cooked rice lingers on the palate. Try it gently warmed alongside grilled mushrooms.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="shell split">
+        <div class="notes">
+          <p class="label" data-ja="蔵見学">Visit Us</p>
+          <h2><span class="en">Behind the<br>indigo curtain.</span><span class="ja">藍の暖簾を、<br>くぐって。</span></h2>
+          <p class="bodyText" data-ja="軒先の丸い杉玉が、蔵の入口の目印です。新酒の季節に吊るす青々とした杉の葉は、酒が熟すにつれ、ゆっくりと栗色へ変わります。">Look for the cedar ball above the door. We hang it while the needles are still green to mark the first sake of the season. As the sake matures, the cedar turns chestnut brown.</p>
+          <button type="button" class="outline" id="show-tour" data-ja="見学の流れを見る">Explore the tour</button>
+        </div>
+        <img class="plate" src="entrance.webp" width="1122" height="1402" loading="lazy" alt="Cedar ball and indigo curtain at the brewery entrance." data-alt-ja="蔵の入口にかかる杉玉と藍の暖簾">
+      </div>
+    </section>
+
+    <section class="photo pair" id="pairings">
+      <img class="backdrop" src="pairing.webp" loading="lazy" alt="A pink cherry blossom confection beside porcelain sake ware." data-alt-ja="白い酒器の傍らに置かれた桜の練り切り">
+      <div class="shell">
+        <p class="label" data-ja="日本酒と和菓子">Sake &amp; Wagashi</p>
+        <h2><span class="en">A sip of spring.</span><span class="ja">春を、ひとくち。</span></h2>
+        <h3 data-ja="霧 と 桜の練り切り">Kiri &amp; Sakura Nerikiri</h3>
+        <p data-ja="一枚ずつ花びらをかたどった桜の練り切り。白あんのやさしい甘みがほどけたら、冷たい「霧」をひとくち。洋梨のような香りが、ふわりと花開きます。">A confectioner shapes sweet white bean paste into a cherry blossom, petal by petal. Let the sweetness soften on your tongue, then take a sip of chilled Kiri. Notice how the scent of pear opens up.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#home" aria-label="Kasane Sake Brewery"><img src="crest.svg" width="56" height="56" alt=""><span class="wordmark">KASANE<small>SAKE BREWERY</small></span></a>
+    <p data-ja="かさね酒造は架空の酒蔵です。掲載の銘柄・蔵見学は創作です。">Kasane is a fictional brewery. Its sake and tours are illustrative.</p>
+    <a class="top" href="#home" data-ja="ページの先頭へ">Back to top</a>
+  </footer>
+  <dialog id="tour" aria-labelledby="tour-title">
+    <button type="button" id="close-tour" aria-label="Close" data-label-ja="閉じる">×</button>
+    <p class="label" data-ja="蔵見学の一例">Sample itinerary</p>
+    <h2 id="tour-title" data-ja="蔵で過ごす一時間。">An hour at Kasane.</h2>
+    <dl>
+      <dt data-ja="田を望む中庭 · 15分">The courtyard · 15 min</dt>
+      <dd data-ja="棚田を眺めながら、雪が水になり、稲を育むまでをたどります。">Follow the journey of mountain water through the terraces from the courtyard.</dd>
+      <dt data-ja="仕込み蔵の見学通路 · 25分">The brewing gallery · 25 min</dt>
+      <dd data-ja="精米した米を手に取り、見学窓から仕込みの道具を見て回ります。">Hold polished grains in your palm and see the brewing tools through the gallery windows.</dd>
+      <dt data-ja="試飲と季節の和菓子 · 20分">Sake and wagashi · 20 min</dt>
+      <dd data-ja="季節のひと品と酒の相性を楽しみます。お酒を召し上がらない方には雪どけの仕込み水を。">Discover a seasonal pairing in the tasting room. Mountain spring water is available as an alcohol-free option.</dd>
+    </dl>
+    <p class="notice" data-ja="架空の見学プランです。予約は受け付けておりません。">This fictional tour is for demonstration only. No bookings are taken.</p>
+  </dialog>
+</body>
+</html>

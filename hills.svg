@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 298" fill="none">
+<defs>
+ <linearGradient id="mountain" x2="0" y2="1"><stop stop-color="#49594c" stop-opacity=".95"/><stop offset="1" stop-color="#677769" stop-opacity=".02"/></linearGradient>
+ <pattern id="silver" width="2" height="3" patternUnits="userSpaceOnUse"><path d="M0 .5h2" stroke="#f4f0dc" stroke-width=".6"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#f8f6ef"/><stop offset=".14" stop-color="#f8f6ef" stop-opacity="0"/><stop offset=".86" stop-color="#f8f6ef" stop-opacity="0"/><stop offset="1" stop-color="#f8f6ef"/></linearGradient>
+</defs>
+<circle cx="323" cy="99" r="59" fill="#cbac77"/>
+<path d="M0 147L122 85 139 89 154 71 165 75 196 53 204 60 214 59 250 86 262 82 287 102 301 101 314 113 346 92 360 96 408 72 457 121 510 118V195H0" fill="url(#mountain)" opacity=".43"/>
+<path d="M0 117L76 107 101 115 128 105 172 118 185 114 244 139 264 134 303 143 347 125 358 129 388 109 401 112 450 82 469 92 510 86V215H0" fill="url(#mountain)" opacity=".66"/>
+<path d="M0 87L18 84 58 119 76 118 89 131 107 126 140 146 168 143 224 164 268 166 310 174 253 191 0 224Z" fill="url(#mountain)"/>
+<path d="M510 98L487 109 472 113 461 137 447 132 411 153 381 153 322 171 208 194 150 212 294 227 510 254Z" fill="url(#mountain)"/>
+<path d="M0 194L60 178 79 173 112 174 129 185 146 181 211 199 284 218 373 225 441 242 0 269Z" fill="url(#mountain)" opacity=".85"/>
+<path d="M0 263C191 221 312 270 510 184V264H0" fill="url(#mountain)" opacity=".83"/>
+<path fill="url(#silver)" opacity=".25" d="M0 0h510v298H0z"/>
+<path fill="url(#fade)" d="M0 0h510v298H0z"/>
+</svg>
